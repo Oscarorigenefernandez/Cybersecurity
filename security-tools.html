@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#080d12">
+<meta name="description" content="Free, privacy-first password tools and a practical website security checklist from OscarCyber.">
+<title>Security Toolkit | OscarCyber</title>
+<style>
+:root{color-scheme:dark;--bg:#080d12;--panel:#0d151c;--line:#20313a;--green:#a3ff3f;--cyan:#39d9ed;--muted:#9aabb4;--white:#edf5f7}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 85% 0%,#183126 0,transparent 32%),var(--bg);color:var(--white);font:15px/1.65 Inter,system-ui,sans-serif}
+a{color:inherit;text-decoration:none}.wrap{width:min(1100px,92%);margin:auto}
+header{position:sticky;top:0;z-index:5;background:#080d12ed;border-bottom:1px solid var(--line);backdrop-filter:blur(14px)}
+nav{min-height:70px;display:flex;align-items:center;justify-content:space-between;gap:18px}.brand{font-weight:900;letter-spacing:1px}.brand span,h1 span,h2 span{color:var(--green)}.links{display:flex;gap:20px;flex-wrap:wrap}.links a{font-size:13px;color:var(--muted)}.links a:hover{color:var(--green)}
+.hero{padding:75px 0 35px}.eyebrow{font:11px ui-monospace,monospace;letter-spacing:2px;color:var(--green)}h1{font-size:clamp(42px,7vw,72px);line-height:1.02;letter-spacing:-2px;margin:15px 0}.intro{max-width:680px;color:var(--muted);line-height:1.8}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;padding:20px 0 70px}.card{background:linear-gradient(145deg,#101c22,#0b1218);border:1px solid var(--line);border-radius:16px;padding:25px;box-shadow:0 18px 50px #0003}.wide{grid-column:1/-1}h2{font-size:25px;margin:7px 0 8px}.muted{color:var(--muted);font-size:13px}
+label{display:block;font-size:12px;color:#c6d4d9;margin:17px 0 7px}input[type=number],input[type=text]{width:100%;padding:13px;border:1px solid #30434c;border-radius:8px;background:#071016;color:white;font:14px ui-monospace,monospace}
+.controls{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}.btn{border:1px solid #395347;background:#13221a;color:var(--green);border-radius:8px;padding:11px 15px;font-weight:700;cursor:pointer}.btn.primary{background:var(--green);color:#071007;border-color:var(--green)}.btn:hover{filter:brightness(1.12)}.btn:focus-visible,input:focus-visible{outline:2px solid var(--cyan);outline-offset:3px}
+.output{margin-top:15px;padding:14px;background:#071016;border:1px solid var(--line);border-radius:9px;overflow-wrap:anywhere;font:16px ui-monospace,monospace;min-height:50px}
+.meter{height:7px;background:#25343b;border-radius:9px;margin-top:12px;overflow:hidden}.meter div{height:100%;width:0;background:var(--green);transition:width .2s}.hint{font-size:12px;color:var(--muted);margin-top:9px}
+.checks{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:17px}.check{display:flex;gap:10px;align-items:flex-start;padding:12px;background:#091219;border:1px solid var(--line);border-radius:9px;font-size:13px}.check input{accent-color:var(--green);margin-top:4px}
+.score{color:var(--green);font:700 30px ui-monospace,monospace;margin-top:14px}
+.notice{border-left:3px solid var(--cyan);padding:12px 15px;background:#0c1b21;color:#c5d4d9;font-size:12px;margin-top:18px}
+footer{border-top:1px solid var(--line);padding:25px 0;color:var(--muted);font-size:12px}
+@media(max-width:720px){.grid{grid-template-columns:1fr}.wide{grid-column:auto}.checks{grid-template-columns:1fr}nav{align-items:flex-start;flex-direction:column;padding:15px 0}.hero{padding-top:55px}}
+</style>
+</head>
+<body>
+<header><nav class="wrap"><a class="brand" href="index.html">OSCAR<span>CYBER</span></a><div class="links"><a href="index.html">Home</a><a href="projects.html">Projects</a><a href="security-check.html">Breach checker</a></div></nav></header>
+<main class="wrap">
+<section class="hero"><div class="eyebrow">PRIVACY-FIRST SECURITY TOOLKIT / 001</div><h1>Make your next move<br><span>more secure.</span></h1><p class="intro">Simple tools and practical checks to help protect accounts and websites. Password generation happens on your device. This toolkit does not store or transmit generated passwords.</p></section>
+<div class="grid">
+<section class="card">
+<div class="eyebrow">TOOL 01 · LOCAL ONLY</div><h2>Secure password generator</h2><p class="muted">Generate a unique random password with your browser's cryptographic random-number generator.</p>
+<label for="length">Password length</label><input id="length" type="number" min="16" max="64" value="20">
+<div class="controls"><button class="btn primary" id="generate">Generate password</button><button class="btn" id="copy">Copy password</button></div>
+<div class="output" id="password" aria-live="polite">Tap Generate password to begin.</div><div class="hint" id="copyStatus">Use a different password for every account. Save it in a reputable password manager.</div>
+<div class="notice">The password is created locally in this browser tab. It is not sent to OscarCyber, saved to a server, or included in analytics. Avoid generating passwords on shared or untrusted devices.</div>
+</section>
+<section class="card">
+<div class="eyebrow">TOOL 02 · ACCOUNT HYGIENE</div><h2>Account protection checklist</h2><p class="muted">Tick the protections you have enabled. Your progress stays in this page only.</p>
+<div class="checks" id="accountChecks">
+<label class="check"><input type="checkbox"> Unique password for every account</label>
+<label class="check"><input type="checkbox"> Multi-factor authentication enabled</label>
+<label class="check"><input type="checkbox"> Recovery email and phone are current</label>
+<label class="check"><input type="checkbox"> Passkeys enabled where supported</label>
+<label class="check"><input type="checkbox"> Software and devices are updated</label>
+<label class="check"><input type="checkbox"> Recovery codes stored safely offline</label>
+</div><div class="score" id="accountScore">0 / 6</div><div class="hint">A checklist is a reminder, not a security audit.</div>
+</section>
+<section class="card wide">
+<div class="eyebrow">TOOL 03 · WEBSITE OWNER CHECKLIST</div><h2>Website security quick review</h2><p class="muted">For a website you own or are authorized to manage. Select the controls you have verified in your hosting and site settings.</p>
+<div class="checks" id="siteChecks">
+<label class="check"><input type="checkbox"> HTTPS is enabled and HTTP redirects to HTTPS</label>
+<label class="check"><input type="checkbox"> CMS, themes, plugins, and dependencies are updated</label>
+<label class="check"><input type="checkbox"> Admin accounts use MFA and unique passwords</label>
+<label class="check"><input type="checkbox"> Unused plugins, accounts, and access keys are removed</label>
+<label class="check"><input type="checkbox"> Regular backups exist and a restore was tested</label>
+<label class="check"><input type="checkbox"> Forms collect only necessary information</label>
+<label class="check"><input type="checkbox"> Security headers and cookie settings were reviewed</label>
+<label class="check"><input type="checkbox"> SPF, DKIM, and DMARC are configured for domain email</label>
+</div><div class="score" id="siteScore">0 / 8</div><div class="notice">This is a manual self-assessment. It does not scan a website, test vulnerabilities, or certify that a site is secure. Only perform security testing on systems you own or have clear written permission to assess.</div>
+</section>
+<section class="card wide">
+<div class="eyebrow">NEED A HAND?</div><h2>Start with a clear, safe scope.</h2><p class="muted">OscarCyber is building practical experience with website setup reviews, account-security guidance, MFA setup walkthroughs, backup checklists, and basic security education. No password collection, intrusive testing, malware removal, or guarantees of protection.</p>
+<div class="controls"><a class="btn primary" href="mailto:oscarorigene07@gmail.com?subject=OscarCyber%20security%20help">Ask about a security setup</a><a class="btn" href="security-check.html">Open password breach checker</a></div>
+<p class="hint">Any paid work should have written authorization, a clearly defined scope, and appropriate adult oversight. Never ask a client to send you their password or recovery codes.</p>
+</section>
+</div>
+</main>
+<footer><div class="wrap">© 2026 OscarCyber · THINK. BUILD. SECURE.</div></footer>
+<script>
+const alphabet="ABCDEFGHJKLMNPQRSTUVWXYZabcdefghijkmnopqrstuvwxyz23456789!@#$%^&*()-_=+";
+const passwordEl=document.getElementById("password");
+document.getElementById("generate").addEventListener("click",()=>{
+ const n=Number(document.getElementById("length").value);
+ if(!Number.isInteger(n)||n<16||n>64){passwordEl.textContent="Choose a length from 16 to 64.";return;}
+ const bytes=new Uint8Array(n);crypto.getRandomValues(bytes);
+ let value="";for(const b of bytes)value+=alphabet[b%alphabet.length];
+ passwordEl.textContent=value;document.getElementById("copyStatus").textContent="Generated locally. Copy it into your password manager.";
+});
+document.getElementById("copy").addEventListener("click",async()=>{
+ const value=passwordEl.textContent;
+ if(!value||value.startsWith("Tap ")||value.startsWith("Choose "))return;
+ try{await navigator.clipboard.writeText(value);document.getElementById("copyStatus").textContent="Copied. Save it in your password manager, then clear this page."; }
+ catch{document.getElementById("copyStatus").textContent="Clipboard unavailable. Select and copy the password manually.";}
+});
+function bindScore(id,out){const box=document.getElementById(id),checks=[...box.querySelectorAll('input[type="checkbox"]')],render=()=>{document.getElementById(out).textContent=checks.filter(x=>x.checked).length+" / "+checks.length;};checks.forEach(x=>x.addEventListener("change",render));render();}
+bindScore("accountChecks","accountScore");bindScore("siteChecks","siteScore");
+</script>
+</body>
+</html>
