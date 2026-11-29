@@ -1,0 +1,26 @@
+:root{--ink:#101b26;--ink-2:#172635;--paper:#f2f0e9;--card:#1a2a39;--line:#314354;--blue:#8fc7ed;--blue-strong:#4d9ed4;--muted:#a9bac7;--white:#f6f5ef;--lime:#c5df83;--shadow:0 18px 50px #07111b55}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--ink)!important;color:var(--white)!important;font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif!important;line-height:1.7}
+body:before{opacity:.07!important;background-size:56px 56px!important}
+a{transition:color .18s ease,border-color .18s ease,transform .18s ease}
+header,.topbar,.oc-site-nav{background:#101b26f2!important;border-color:var(--line)!important;backdrop-filter:blur(16px)}
+.brand,.oc-brand,nav strong{color:var(--white)!important;letter-spacing:.06em}
+.brand span,.oc-brand span,nav strong span,h1 span,h2 span,.label,.eyebrow,.section-label,.number,.tags,.project-status,.text-link{color:var(--blue)!important}
+nav a,.nav-links a,.links a,.oc-links a{color:var(--muted)!important}
+nav a:hover,.nav-links a:hover,.links a:hover,.oc-links a:hover{color:var(--blue)!important}
+h1,h2,h3{letter-spacing:-.025em}
+h1{font-family:Inter,ui-sans-serif,system-ui,sans-serif!important;font-weight:760!important;line-height:1.03!important}
+h2,h3{font-family:Inter,ui-sans-serif,system-ui,sans-serif!important;font-weight:700!important}
+.card,.panel,.stat,.mission-card,.project-card,.quick-item,.about-card,.focus-card,.contact-box,.radar-panel,.services-card{background:linear-gradient(145deg,#1b2c3b,#152330)!important;border:1px solid var(--line)!important;border-radius:15px!important;box-shadow:var(--shadow)}
+.card:hover,.project-card:hover,.mission-card:hover{border-color:#679fc5!important}
+button,.btn,.primary-btn{border-radius:8px!important}
+.btn-primary,.primary-btn,.btn.primary,.btn:not(.alt){background:var(--blue)!important;color:#10202b!important;border-color:var(--blue)!important}
+.btn:hover,.primary-btn:hover{filter:brightness(1.07);transform:translateY(-2px)}
+input,textarea,select,.output,.result{background:#101b26!important;color:var(--white)!important;border-color:var(--line)!important}
+input:focus-visible,button:focus-visible,a:focus-visible{outline:2px solid var(--blue)!important;outline-offset:3px}
+footer{border-color:var(--line)!important;color:#91a4b3!important}
+.notice{background:#172d3b!important;border-color:var(--blue)!important;color:#dce8ed!important}
+.pill,.difficulty{border-color:var(--line)!important;color:var(--blue)!important}
+.stat strong b,.score,.live,.online,.mission-bottom span{color:var(--lime)!important}
+@media(max-width:700px){nav{gap:12px}.links,.nav-links,.oc-links{gap:12px!important}}
