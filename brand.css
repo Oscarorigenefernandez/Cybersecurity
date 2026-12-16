@@ -161,3 +161,26 @@ input:focus, textarea:focus, select:focus { border-color: var(--green) !importan
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; }
 }
+
+
+/* Shared responsive and accessibility polish for every OscarCyber page */
+img, video, iframe, canvas, svg { max-width: 100%; }
+button, .button, .btn, .primary-btn { min-height: 44px; }
+.card, .panel, .feature-card, .project-card, .mission-card { overflow-wrap: anywhere; }
+input, textarea, select { max-width: 100%; }
+::selection { color: #071007; background: var(--green); }
+@media (max-width: 760px) {
+  .wrap, .container { width: min(100% - 32px, 1120px); }
+  .hero { gap: 30px; }
+  .grid { gap: 14px; }
+  header nav, .nav, .site-nav { flex-wrap: wrap; }
+}
+@media (max-width: 560px) {
+  .grid { grid-template-columns: 1fr !important; }
+  .wide { grid-column: auto !important; }
+  .links, .oc-links { gap: 12px; }
+  .links a, .oc-links a { font-size: 12px; }
+  .hero { padding-top: 48px; padding-bottom: 48px; }
+  h1 { overflow-wrap: anywhere; }
+  .card, .panel { padding: 20px; }
+}
