@@ -768,3 +768,38 @@ footer h2, footer h3, footer a, footer p { color: #f8fafc !important; }
   .nav-links { background: #0d1320 !important; border-color: #263247 !important; }
   .nav-links a { color: #f8fafc !important; }
 }
+
+/* FINAL BRAND OVERRIDE — OscarCyber black + electric green */
+:root{color-scheme:dark!important;--bg:#050805;--bg-soft:#0a110b;--panel:#0d160f;--panel-raised:#111d13;--line:#203725;--line-bright:#376b42;--green:#9cff35;--green-soft:#c1ff80;--cyan:#65e6a2;--text:#f4fff4;--muted:#a1b3a3;--muted-strong:#d4e2d5;--shadow:0 18px 48px rgba(0,0,0,.42)}
+html,body,body>*,main,main>*,.section,.section-muted,.principles-band,.wrap,.container,.hero,.hero-section,.hero-wrap{background-color:#050805!important;color:#f4fff4!important}
+html,body{background:#050805!important}
+body{background-image:radial-gradient(ellipse at 85% 0%,rgba(65,150,75,.17),transparent 38%)!important;color:#f4fff4!important}
+body::before{display:none!important}
+body::after{opacity:.24!important;background-image:radial-gradient(2px 2px at 18px 28px,#b9ffc2 98%,transparent),radial-gradient(2px 2px at 82px 110px,#fff 98%,transparent),radial-gradient(1.5px 1.5px at 145px 65px,#b9ffc2 98%,transparent),radial-gradient(2px 2px at 220px 155px,#fff 98%,transparent)!important}
+.site-header,header,.topbar,.oc-site-nav{background:rgba(5,8,5,.97)!important;color:#f4fff4!important;border-color:#203725!important}
+.site-header::after{background:linear-gradient(90deg,transparent,#9cff35 50%,transparent)!important}
+.brand,.brand-name,.brand-name span,.brand span:last-child,h1,h2,h3,h4,.hero h1,.hero h2,.hero p,.feature-card h3,.value-card h3,.card h1,.card h2,.card h3,.panel h1,.panel h2,.panel h3,.brief-card h1,.brief-card h2,.brief-card h3,.tool-card h2,.tool-card h3,.service-card h2,.service-card h3{color:#f4fff4!important}
+.eyebrow,h1 span,h2 span,.brand-name span,.brand span:last-child,.feature-arrow,.feature-link,.text-link,.footer-motto,.principle-index,.value-card>span,.console-live,.console-foot,.score,.live,.online,.mission-bottom span,.pill{color:#9cff35!important}
+.brand-mark{background:#9cff35!important;color:#071007!important;border-color:#9cff35!important}
+.nav-links a,.links a,nav a{color:#c4d3c5!important}.nav-links a:hover,.links a:hover,nav a:hover{color:#9cff35!important}
+.nav-links .nav-contact{background:#101b12!important;color:#f4fff4!important;border-color:#376b42!important}
+.hero-console,.feature-card,.value-card,.about-card,.values-card,.card,.panel,.stat,.mission-card,.project-card,.brief-card,.tool-card,.service-card{background:linear-gradient(145deg,#111b13,#0a100b)!important;color:#f4fff4!important;border:1px solid #29452e!important;box-shadow:0 18px 48px rgba(0,0,0,.38)!important}
+.feature-card-main{background:linear-gradient(145deg,#172b19,#0b130c)!important}
+.feature-card p,.value-card p,.console-row,.console-title,.console-head,.console-foot,.feature-top,.card p,.panel p,.brief-card p,.brief-card label,.tool-card p,.service-card p{color:#a1b3a3!important}
+.console-logo,.console-logo b{color:#9cff35!important}.console-logo span:last-of-type{color:#f4fff4!important}
+.console-rule,.console-row{border-color:#29452e!important}
+.principles-band,.section-muted{background:#0a110b!important;color:#f4fff4!important;border-color:#203725!important}
+.contact-panel{background:linear-gradient(120deg,#142518,#0a110b)!important;color:#f4fff4!important;border-color:#376b42!important}
+.contact-panel h2,.contact-panel h3,.contact-panel p{color:#f4fff4!important}
+input,textarea,select,.brief-field input,.brief-field select,.brief-field textarea{background:#080e09!important;color:#f4fff4!important;border:1px solid #376b42!important}
+input::placeholder,textarea::placeholder{color:#829584!important}
+input:focus,textarea:focus,select:focus{outline:3px solid rgba(156,255,53,.22)!important;border-color:#9cff35!important}
+.brief-note,.notice{background:#122016!important;color:#d4e2d5!important;border-left-color:#9cff35!important}
+.brief-submit,.button-primary,.btn-primary,.btn.primary,.primary-btn,.btn:not(.alt){background:#9cff35!important;color:#071007!important;border-color:#9cff35!important}
+.brief-submit:hover,.button-primary:hover,.btn-primary:hover,.btn.primary:hover,.primary-btn:hover{background:#c1ff80!important;border-color:#c1ff80!important}
+.button,.btn,.primary-btn{color:#9cff35!important;border-color:#376b42!important}
+.button:not(.button-primary),.btn.alt{background:#101b12!important;color:#f4fff4!important;border:1px solid #376b42!important}
+footer,.site-footer{background:#030503!important;color:#c4d3c5!important;border-top:1px solid #203725!important}
+footer h2,footer h3,footer a,footer p{color:#f4fff4!important}.footer-motto{color:#9cff35!important}
+::selection{color:#071007!important;background:#9cff35!important}
+@media(max-width:700px){.nav-links{background:#080e09!important;border-color:#203725!important}.nav-links a{color:#f4fff4!important}}
