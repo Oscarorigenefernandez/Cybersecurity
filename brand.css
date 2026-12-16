@@ -309,3 +309,30 @@ html { scroll-behavior: smooth; scroll-padding-top: 105px; }
   body::after { animation: none !important; }
   .reveal-on-scroll { opacity: 1 !important; transform: none !important; transition: none !important; }
 }
+
+
+/* Pure-white background pass requested: remove warm-grey canvas and grid tint */
+:root {
+  --bg: #ffffff;
+  --bg-soft: #ffffff;
+  --panel: #ffffff;
+  --panel-raised: #ffffff;
+}
+html, body {
+  background: #ffffff !important;
+}
+body {
+  background-image: none !important;
+  color: #171717 !important;
+}
+body::before { display: none !important; }
+.principles-band, .section-muted, main, .section, .wrap {
+  background-color: #ffffff;
+}
+.hero-console, .feature-card, .value-card, .about-card, .values-card,
+.card, .panel, .stat, .mission-card, .project-card, .brief-card {
+  background: #ffffff !important;
+}
+.feature-card-main, .contact-panel, .brief-note, .notice {
+  background: #ffffff !important;
+}
