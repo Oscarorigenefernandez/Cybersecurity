@@ -184,3 +184,64 @@ input, textarea, select { max-width: 100%; }
   h1 { overflow-wrap: anywhere; }
   .card, .panel { padding: 20px; }
 }
+
+
+/* Seasonal Christmas details — layered over the original OscarCyber identity */
+.site-header { position: sticky; }
+.site-header::after {
+  content: "";
+  position: absolute;
+  left: 0; right: 0; bottom: -1px;
+  height: 7px;
+  pointer-events: none;
+  background:
+    radial-gradient(circle at 12px 3px, #d94b4b 0 2px, transparent 2.8px) 0 0 / 42px 7px repeat-x,
+    radial-gradient(circle at 32px 3px, #e6c36a 0 2px, transparent 2.8px) 0 0 / 42px 7px repeat-x;
+  opacity: .9;
+}
+.holiday-banner {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 11px;
+  min-height: 38px;
+  padding: 8px 16px;
+  color: #e8e6d7;
+  background: linear-gradient(90deg, #14251a, #1b3020 50%, #14251a);
+  border-bottom: 1px solid rgba(210, 179, 103, .32);
+  font: 9px/1.5 ui-monospace, SFMono-Regular, Menlo, monospace;
+  letter-spacing: 1.7px;
+  text-align: center;
+}
+.holiday-banner > span:nth-child(2) { color: #e3c16d; font-weight: 800; }
+.holiday-banner > span:nth-child(4) { color: #c4d2c5; }
+.holiday-spark { color: #d94b4b; font-size: 13px; text-shadow: 0 0 10px rgba(217,75,75,.45); }
+.holiday-divider { color: #d94b4b; opacity: .8; }
+body::after {
+  content: "";
+  position: fixed;
+  inset: -12px 0 0;
+  z-index: 25;
+  pointer-events: none;
+  opacity: .38;
+  background-image:
+    radial-gradient(2px 2px at 18px 42px, rgba(255,255,255,.9) 98%, transparent),
+    radial-gradient(2px 2px at 112px 128px, rgba(255,255,255,.75) 98%, transparent),
+    radial-gradient(1.5px 1.5px at 205px 76px, rgba(255,255,255,.8) 98%, transparent),
+    radial-gradient(2px 2px at 288px 190px, rgba(255,255,255,.7) 98%, transparent);
+  background-size: 320px 240px;
+  animation: holiday-snow 18s linear infinite;
+}
+@keyframes holiday-snow {
+  from { background-position: 0 -240px; }
+  to { background-position: 80px 240px; }
+}
+@media (max-width: 560px) {
+  .holiday-banner { gap: 7px; font-size: 8px; letter-spacing: 1px; }
+  .holiday-banner > span:nth-child(4) { flex-basis: 100%; }
+  .site-header::after { height: 6px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  body::after { animation: none; }
+}
