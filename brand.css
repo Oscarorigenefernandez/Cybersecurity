@@ -581,3 +581,60 @@ footer h2, footer h3, footer a, footer p { color: #f8fafc !important; }
   .nav-links { background: #fff !important; }
   .nav-links a { color: #344054 !important; }
 }
+
+
+/* Midnight canvas refresh: remove the white page background */
+:root {
+  color-scheme: dark;
+  --bg: #111827;
+  --bg-soft: #172033;
+  --panel: #ffffff;
+  --panel-raised: #f5f7fa;
+  --text: #f8fafc;
+  --muted: #c1c9d6;
+  --muted-strong: #e2e8f0;
+}
+html, body, main {
+  background: #111827 !important;
+  color: #f8fafc !important;
+}
+body { background-image: none !important; }
+body::before { display: none !important; }
+.site-header, header, .topbar, .oc-site-nav {
+  background: rgba(17,24,39,.96) !important;
+  color: #f8fafc !important;
+  border-bottom: 1px solid #29364d !important;
+}
+.brand, .brand-name, .brand-name span, .brand span:last-child,
+h1, h2, h3, h4, .hero h1, .hero h2, .hero p {
+  color: #f8fafc !important;
+}
+.nav-links a, .links a, nav a { color: #d0d8e5 !important; }
+.nav-links a:hover, .links a:hover, nav a:hover { color: #8da8ff !important; }
+.brand-mark { background: #315efb !important; color: #fff !important; border-color: #315efb !important; }
+.hero, .hero-section, .hero-wrap { color: #f8fafc !important; }
+.eyebrow, .feature-arrow, .feature-link, .text-link,
+.footer-motto, .principle-index, .value-card > span { color: #8da8ff !important; }
+.principles-band, .section-muted {
+  background: #172033 !important;
+  color: #f8fafc !important;
+  border-color: #29364d !important;
+}
+footer {
+  background: #0b1220 !important;
+  color: #d0d8e5 !important;
+  border-top: 1px solid #29364d !important;
+}
+footer h2, footer h3, footer a, footer p { color: #f8fafc !important; }
+.footer-motto { color: #8da8ff !important; }
+.contact-panel {
+  background: #ffffff !important;
+  color: #172033 !important;
+  border-color: #e1e6ed !important;
+}
+.contact-panel h2, .contact-panel h3, .contact-panel p { color: #172033 !important; }
+::selection { color: #111827; background: #cbd7ff; }
+@media (max-width:700px) {
+  .nav-links { background: #111827 !important; }
+  .nav-links a { color: #f8fafc !important; }
+}
