@@ -436,3 +436,148 @@ input, textarea, select,
   .nav-links { background: #242629 !important; }
   .nav-links a { color: #fff !important; }
 }
+
+
+/* Refined OscarCyber palette: soft white, ink, slate and cobalt */
+:root {
+  color-scheme: light;
+  --bg: #f5f7fa;
+  --bg-soft: #eef1f5;
+  --panel: #ffffff;
+  --panel-raised: #ffffff;
+  --line: #e1e6ed;
+  --line-bright: #c7d0dc;
+  --green: #315efb;
+  --green-soft: #e9efff;
+  --cyan: #5478d9;
+  --text: #172033;
+  --muted: #667085;
+  --muted-strong: #344054;
+  --danger: #b42332;
+  --shadow: 0 16px 42px rgba(16, 24, 40, .08);
+}
+html, body, main {
+  background: #f5f7fa !important;
+  color: #172033 !important;
+}
+body { background-image: none !important; }
+body::before { display: none !important; }
+.site-header, header, .topbar, .oc-site-nav {
+  background: rgba(255,255,255,.94) !important;
+  color: #172033 !important;
+  border-bottom: 1px solid #e1e6ed !important;
+  box-shadow: 0 4px 18px rgba(16,24,40,.035) !important;
+  backdrop-filter: blur(14px);
+}
+.brand, .brand-name, .brand-name span, .brand span:last-child,
+h1, h2, h3, h4 { color: #172033 !important; }
+.brand-mark {
+  color: #fff !important;
+  background: #172033 !important;
+  border-color: #172033 !important;
+}
+.nav-links a, .links a, nav a { color: #475467 !important; }
+.nav-links a:hover, .links a:hover, nav a:hover,
+.nav-links a[aria-current="page"] { color: #315efb !important; }
+.nav-links .nav-contact {
+  background: #172033 !important;
+  color: #fff !important;
+  border-color: #172033 !important;
+}
+.hero, .hero-section, .hero-wrap {
+  color: #172033 !important;
+}
+.hero h1, .hero h2, .hero p { color: #172033 !important; }
+.eyebrow, .feature-arrow, .feature-link, .text-link,
+.footer-motto, .principle-index, .value-card > span {
+  color: #315efb !important;
+}
+.hero-console, .feature-card, .value-card, .about-card, .values-card,
+.card, .panel, .stat, .mission-card, .project-card, .brief-card,
+.tool-card, .service-card {
+  background: #fff !important;
+  color: #172033 !important;
+  border: 1px solid #e1e6ed !important;
+  box-shadow: 0 16px 42px rgba(16,24,40,.07) !important;
+}
+.feature-card h3, .value-card h3, .card h1, .card h2, .card h3,
+.panel h1, .panel h2, .panel h3, .brief-card h1, .brief-card h2,
+.brief-card h3, .hero-console h1, .hero-console h2, .hero-console h3,
+.tool-card h2, .tool-card h3, .service-card h2, .service-card h3 {
+  color: #172033 !important;
+}
+.feature-card p, .value-card p, .console-row, .console-title,
+.console-head, .console-foot, .feature-top, .card p, .panel p,
+.brief-card p, .brief-card label, .tool-card p, .service-card p {
+  color: #667085 !important;
+}
+.console-logo, .console-logo span:last-of-type,
+.console-logo b { color: #172033 !important; }
+.console-rule, .console-row { border-color: #e8ecf2 !important; }
+.principles-band, .section-muted {
+  background: #edf1f7 !important;
+  color: #172033 !important;
+  border-color: #e1e6ed !important;
+}
+.contact-panel {
+  background: #172033 !important;
+  color: #fff !important;
+  border-color: #172033 !important;
+}
+.contact-panel h2, .contact-panel h3, .contact-panel p {
+  color: #fff !important;
+}
+input, textarea, select,
+.brief-field input, .brief-field select, .brief-field textarea {
+  background: #fff !important;
+  color: #172033 !important;
+  border: 1px solid #cfd6e1 !important;
+}
+input:focus, textarea:focus, select:focus {
+  outline: 3px solid rgba(49,94,251,.16) !important;
+  border-color: #315efb !important;
+}
+.brief-note, .notice {
+  background: #eef3ff !important;
+  color: #344054 !important;
+  border-left-color: #315efb !important;
+}
+.brief-submit, .button-primary, .btn-primary,
+.button-primary, .btn.primary, .primary-btn, .btn:not(.alt) {
+  background: #315efb !important;
+  color: #fff !important;
+  border-color: #315efb !important;
+}
+.brief-submit:hover, .button-primary:hover, .btn-primary:hover,
+.btn.primary:hover, .primary-btn:hover {
+  background: #244bd6 !important;
+  border-color: #244bd6 !important;
+}
+.button, .btn, .primary-btn {
+  border-radius: 12px;
+}
+.button:not(.button-primary), .btn.alt {
+  background: #fff !important;
+  color: #172033 !important;
+  border: 1px solid #cfd6e1 !important;
+}
+.pill, .score, .live, .online, .mission-bottom span {
+  color: #315efb !important;
+}
+a { text-underline-offset: 3px; }
+a:focus-visible, button:focus-visible {
+  outline: 3px solid rgba(49,94,251,.45) !important;
+  outline-offset: 3px !important;
+}
+footer {
+  background: #172033 !important;
+  color: #d0d5dd !important;
+  border-top-color: #26334a !important;
+}
+footer h2, footer h3, footer a, footer p { color: #f8fafc !important; }
+.footer-motto { color: #a9bcff !important; }
+::selection { color: #172033; background: #dce5ff; }
+@media (max-width:700px) {
+  .nav-links { background: #fff !important; }
+  .nav-links a { color: #344054 !important; }
+}
