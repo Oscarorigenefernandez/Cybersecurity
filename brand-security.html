@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#111713">
+<meta name="description" content="A practical security checkup for small businesses, creators and Instagram-led brands. Review account protection and website basics.">
+<title>Brand Security Desk | OscarCyber</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="brand.css">
+<style>
+:root{--desk-bg:#111713;--desk-paper:#e9e8df;--desk-ink:#202821;--desk-muted:#aeb9ae;--desk-accent:#c5df8b;--desk-line:rgba(233,232,223,.16)}
+body{background:var(--desk-bg);color:#e9eee7;font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}
+body:before{display:none}
+.desk-wrap{width:min(1120px,90%);margin:auto}
+.desk-header{border-bottom:1px solid var(--desk-line);background:#111713}
+.desk-nav{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.desk-brand{font-size:13px;font-weight:850;letter-spacing:2px}.desk-brand b{color:var(--desk-accent);font-weight:850}
+.desk-navlinks{display:flex;gap:24px;font-size:12px;color:#b6c0b7}
+.desk-navlinks a:hover,.desk-back:hover{color:var(--desk-accent)}
+.desk-hero{padding:76px 0 62px;display:grid;grid-template-columns:1fr 300px;gap:70px;align-items:end}
+.desk-kicker,.eyebrow{font:10px/1.5 ui-monospace,monospace;letter-spacing:1.8px;text-transform:uppercase;color:var(--desk-accent)}
+.desk-hero h1{font-family:Georgia,"Times New Roman",serif;font-weight:400;font-size:clamp(48px,7vw,82px);line-height:.98;letter-spacing:-2.8px;max-width:760px;margin:20px 0 22px;color:var(--desk-paper)}
+.desk-hero h1 em{color:var(--desk-accent);font-style:italic}
+.desk-intro{font-size:16px;line-height:1.8;color:#bdc8be;max-width:650px}
+.desk-aside{border-left:1px solid var(--desk-line);padding:10px 0 10px 22px;color:#b6c0b7;font-size:12px;line-height:1.8}
+.desk-aside strong{display:block;color:var(--desk-paper);font-size:13px;margin-bottom:8px}
+.desk-meta{border-top:1px solid var(--desk-line);border-bottom:1px solid var(--desk-line);display:flex;gap:34px;flex-wrap:wrap;padding:16px 0;color:#aeb9ae;font:10px ui-monospace,monospace;letter-spacing:1px}
+.desk-meta b{color:var(--desk-accent);font-weight:500}
+.desk-main{padding:58px 0 90px}
+.desk-section-head{display:flex;justify-content:space-between;gap:24px;align-items:end;margin-bottom:25px}
+.desk-section-head h2{font:400 clamp(28px,4vw,42px)/1.1 Georgia,serif;margin:8px 0 0;color:var(--desk-paper)}
+.desk-section-head p{max-width:420px;color:#aeb9ae;font-size:13px;line-height:1.7;margin:0}
+.desk-columns{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.desk-panel{border:1px solid var(--desk-line);background:#171f19;padding:24px}
+.desk-panel-top{display:flex;justify-content:space-between;gap:10px;align-items:center;padding-bottom:18px;border-bottom:1px solid var(--desk-line)}
+.desk-panel-top h3{font:400 24px Georgia,serif;color:var(--desk-paper);margin:0}
+.desk-tag{font:9px ui-monospace,monospace;letter-spacing:1px;color:var(--desk-accent);border:1px solid #536347;padding:5px 8px}
+.desk-check{display:grid;grid-template-columns:1fr 122px;gap:14px;align-items:center;padding:16px 0;border-bottom:1px solid rgba(233,232,223,.1)}
+.desk-check:last-child{border:0;padding-bottom:0}
+.desk-check strong{display:block;font-size:13px;font-weight:650;color:#e8ede6}
+.desk-check small{display:block;color:#9eaaa0;font-size:11px;line-height:1.55;margin-top:4px}
+.desk-check select{width:100%;background:#101713;color:#e9eee7;border:1px solid #465449;border-radius:2px;padding:9px 7px;font-size:11px;min-height:40px}
+.desk-summary{margin-top:24px;border:1px solid #667a54;background:#1b251b;padding:25px;display:grid;grid-template-columns:1fr 1.2fr;gap:30px}
+.desk-score-label{font:10px ui-monospace,monospace;color:var(--desk-accent);letter-spacing:1.5px}
+.desk-score{font:400 58px/1 Georgia,serif;color:var(--desk-paper);margin:12px 0}
+.desk-score-note{color:#aeb9ae;font-size:11px;line-height:1.6}
+.desk-results h3{font:400 24px Georgia,serif;color:var(--desk-paper);margin:0 0 12px}
+.desk-results ul{margin:0;padding-left:18px;color:#c0cbc0;font-size:12px;line-height:1.9}
+.desk-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.desk-button{border:1px solid var(--desk-accent);background:var(--desk-accent);color:#172017;padding:12px 16px;font-size:11px;font-weight:750;letter-spacing:.3px;cursor:pointer;min-height:44px}
+.desk-button.secondary{background:transparent;color:var(--desk-accent)}
+.desk-button:hover{filter:brightness(1.08);transform:translateY(-1px)}
+.desk-note{margin-top:28px;padding:17px 19px;border-left:2px solid var(--desk-accent);background:#18211a;color:#aeb9ae;font-size:11px;line-height:1.75}
+.desk-bottom{padding:36px 0;border-top:1px solid var(--desk-line);display:flex;justify-content:space-between;gap:24px;align-items:center;color:#9eaaa0;font-size:11px}
+.desk-bottom strong{color:#e9eee7;display:block;font-size:14px;margin-bottom:5px}
+@media(max-width:760px){.desk-hero{grid-template-columns:1fr;gap:25px;padding-top:55px}.desk-aside{max-width:500px}.desk-columns{grid-template-columns:1fr}.desk-section-head{display:block}.desk-section-head p{margin-top:12px}.desk-summary{grid-template-columns:1fr;gap:18px}}
+@media(max-width:520px){.desk-nav{align-items:flex-start;flex-direction:column;padding:16px 0}.desk-navlinks{gap:14px;flex-wrap:wrap}.desk-check{grid-template-columns:1fr 112px}.desk-panel{padding:17px}.desk-meta{gap:13px}.desk-bottom{display:block}.desk-bottom>*+*{margin-top:12px}}
+@media print{body{background:#fff;color:#111}.desk-header,.desk-navlinks,.desk-actions,.desk-bottom{display:none!important}.desk-hero{padding:25px 0}.desk-hero h1,.desk-section-head h2,.desk-panel-top h3,.desk-check strong,.desk-results h3{color:#111}.desk-intro,.desk-aside,.desk-check small,.desk-results ul,.desk-score-note{color:#333}.desk-panel,.desk-summary{background:#fff;border:1px solid #bbb;break-inside:avoid}.desk-check select{border:0;color:#111;background:#fff}.desk-tag,.desk-kicker,.desk-score-label{color:#333}.desk-score{color:#111}}
+</style>
+</head>
+<body>
+<header class="desk-header"><nav class="desk-nav desk-wrap" aria-label="Main navigation"><a class="desk-brand" href="index.html">OSCAR<b>CYBER</b></a><div class="desk-navlinks"><a href="index.html">Home</a><a href="security-tools.html">Tools</a><a href="website-review.html">Website review</a><a href="services.html">Services</a></div></nav></header>
+<main>
+<section class="desk-hero desk-wrap">
+<div><div class="desk-kicker">A PRACTICAL CHECKUP / FOR SMALL BRANDS</div><h1>Your brand is online.<br><em>Keep it protected.</em></h1><p class="desk-intro">A clear, no-nonsense review of the accounts and website your business depends on. Work through the questions, spot gaps, and leave with a short list of sensible next steps.</p></div>
+<aside class="desk-aside"><strong>Before you begin</strong>This is a guided self-assessment, not an automated scan or security certification. Only review accounts and websites you own or are authorized to manage. Never enter passwords, recovery codes, or private customer information here.</aside>
+</section>
+<div class="desk-wrap desk-meta"><span><b>01</b> SOCIAL ACCOUNT</span><span><b>02</b> WEBSITE BASICS</span><span><b>03</b> ACTION PLAN</span><span>NO LOGIN REQUIRED</span></div>
+<section class="desk-main desk-wrap">
+<div class="desk-section-head"><div><div class="desk-kicker">THE BRAND SECURITY DESK</div><h2>Start with the essentials.</h2></div><p>Choose the answer that best describes your current setup. “Not sure” is a useful answer—it tells you what to verify next.</p></div>
+<div class="desk-columns">
+<section class="desk-panel" aria-labelledby="social-heading"><div class="desk-panel-top"><h3 id="social-heading">Instagram & social</h3><span class="desk-tag">ACCOUNT ACCESS</span></div>
+<div class="desk-check"><label for="ig2fa"><strong>Two-factor authentication is on</strong><small>Use an authenticator app or another strong method; avoid relying only on SMS where better options are available.</small></label><select id="ig2fa" data-check data-area="social"><option value="unanswered">Choose status</option><option value="yes">Yes — in place</option><option value="no">No — needs work</option><option value="unsure">Not sure</option></select></div><div class="desk-check"><label for="igemail"><strong>The email behind the account is secured</strong><small>That email has its own unique password and two-factor authentication.</small></label><select id="igemail" data-check data-area="social"><option value="unanswered">Choose status</option><option value="yes">Yes — in place</option><option value="no">No — needs work</option><option value="unsure">Not sure</option></select></div><div class="desk-check"><label for="igrecovery"><strong>Recovery details are current</strong><small>The account's email and phone details belong to the business and can be accessed by the right owner.</small></label><select id="igrecovery" data-check data-area="social"><option value="unanswered">Choose status</option><option value="yes">Yes — in place</option><option value="no">No — needs work</option><option value="unsure">Not sure</option></select></div><div class="desk-check"><label for="igaccess"><strong>Admin access is limited</strong><small>Only trusted people have access; former staff and agencies have been removed.</small></label><select id="igaccess" data-check data-area="social"><option value="unanswered">Choose status</option><option value="yes">Yes — in place</option><option value="no">No — needs work</option><option value="unsure">Not sure</option></select></div><div class="desk-check"><label for="igapps"><strong>Connected apps have been reviewed</strong><small>Remove services the business no longer uses or does not recognize.</small></label><select id="igapps" data-check data-area="social"><option value="unanswered">Choose status</option><option value="yes">Yes — in place</option><option value="no">No — needs work</option><option value="unsure">Not sure</option></select></div><div class="desk-check"><label for="igphish"><strong>The team knows how to spot fake support messages</strong><small>Verify account warnings inside the official app; do not trust urgent DMs or links asking for login details.</small></label><select id="igphish" data-check data-area="social"><option value="unanswered">Choose status</option><option value="yes">Yes — in place</option><option value="no">No — needs work</option><option value="unsure">Not sure</option></select></div>
+</section>
+<section class="desk-panel" aria-labelledby="website-heading"><div class="desk-panel-top"><h3 id="website-heading">Business website</h3><span class="desk-tag">SITE & DOMAIN</span></div>
+<div class="desk-check"><label for="webhttps"><strong>The website uses HTTPS</strong><small>The browser shows a secure connection and visitors are redirected to the HTTPS version.</small></label><select id="webhttps" data-check data-area="website"><option value="unanswered">Choose status</option><option value="yes">Yes — in place</option><option value="no">No — needs work</option><option value="unsure">Not sure</option></select></div><div class="desk-check"><label for="webupdates"><strong>The platform and extensions are maintained</strong><small>The CMS, themes, plugins, and other site components receive updates.</small></label><select id="webupdates" data-check data-area="website"><option value="unanswered">Choose status</option><option value="yes">Yes — in place</option><option value="no">No — needs work</option><option value="unsure">Not sure</option></select></div><div class="desk-check"><label for="webadmin"><strong>Admin accounts are protected</strong><small>Administrator accounts use unique passwords and multi-factor authentication where available.</small></label><select id="webadmin" data-check data-area="website"><option value="unanswered">Choose status</option><option value="yes">Yes — in place</option><option value="no">No — needs work</option><option value="unsure">Not sure</option></select></div><div class="desk-check"><label for="webbackup"><strong>Backups are recent and restorable</strong><small>A backup exists outside the main hosting account, and someone knows how to restore it.</small></label><select id="webbackup" data-check data-area="website"><option value="unanswered">Choose status</option><option value="yes">Yes — in place</option><option value="no">No — needs work</option><option value="unsure">Not sure</option></select></div><div class="desk-check"><label for="webhost"><strong>Hosting and domain accounts are protected</strong><small>The registrar and hosting accounts use MFA, current recovery details, and limited access.</small></label><select id="webhost" data-check data-area="website"><option value="unanswered">Choose status</option><option value="yes">Yes — in place</option><option value="no">No — needs work</option><option value="unsure">Not sure</option></select></div><div class="desk-check"><label for="webforms"><strong>Customer data is handled carefully</strong><small>Forms collect only necessary information, use reputable services, and have clear privacy information.</small></label><select id="webforms" data-check data-area="website"><option value="unanswered">Choose status</option><option value="yes">Yes — in place</option><option value="no">No — needs work</option><option value="unsure">Not sure</option></select></div>
+</section>
+</div>
+<section class="desk-summary" aria-live="polite" aria-labelledby="summary-heading">
+<div><div class="desk-score-label">YOUR CHECKUP PROGRESS</div><div class="desk-score" id="score">0/12</div><div class="desk-score-note" id="score-note">Answer the questions to build your action list. This is a checklist completion count, not a security rating.</div></div>
+<div class="desk-results"><h3 id="summary-heading">Your next steps</h3><ul id="recommendations"><li>Start with the Instagram account and the email used to recover it.</li><li>Then check the website admin and domain registrar accounts.</li></ul><div class="desk-actions"><button class="desk-button" id="print-report" type="button">Print / save report</button><button class="desk-button secondary" id="reset-check" type="button">Reset answers</button></div></div>
+</section>
+<div class="desk-note"><strong>Important:</strong> This page runs in your browser and does not send your answers to OscarCyber. It does not log into Instagram, inspect your website's server, test security headers, or verify backups. For a technical review, get written permission and agree on the scope before any work begins.</div>
+</section>
+</main>
+<footer class="desk-bottom desk-wrap"><div><strong>OscarCyber</strong>Independent learning-led cybersecurity project.</div><div>Want help understanding your checklist? <a href="mailto:oscarorigene07@gmail.com?subject=Brand%20Security%20Checkup" style="color:var(--desk-accent);text-decoration:underline">Contact Oscar ↗</a></div><div><a href="index.html">Back to home ↑</a></div></footer>
+<script>
+const checks=[...document.querySelectorAll("[data-check]")];
+const score=document.getElementById("score");
+const scoreNote=document.getElementById("score-note");
+const recommendations=document.getElementById("recommendations");
+function updateReport(){
+ const answered=checks.filter(x=>x.value!=="unanswered");
+ const yes=checks.filter(x=>x.value==="yes").length;
+ const needs=checks.filter(x=>x.value==="no");
+ const unsure=checks.filter(x=>x.value==="unsure");
+ score.textContent=answered.length+"/12";
+ scoreNote.textContent=answered.length===0?"Answer the questions to build your action list. This is a checklist completion count, not a security rating.":answered.length+" of 12 items reviewed · "+yes+" marked as in place · "+(needs.length+unsure.length)+" to follow up.";
+ const items=[];
+ needs.forEach(x=>items.push(x.labels[0].querySelector("strong").textContent+" — address this gap."));
+ unsure.forEach(x=>items.push(x.labels[0].querySelector("strong").textContent+" — verify the current setup."));
+ if(checks.some(x=>x.value==="unanswered"))items.push("Complete the remaining questions for a fuller checklist.");
+ if(items.length===0&&answered.length===12)items.push("All 12 items are marked in place. Keep recovery details current and revisit this checklist quarterly.");
+ if(items.length===0)items.push("Choose a status for each item to generate your action list.");
+ recommendations.innerHTML="";
+ items.forEach(item=>{const li=document.createElement("li");li.textContent=item;recommendations.appendChild(li);});
+}
+checks.forEach(x=>x.addEventListener("change",updateReport));
+document.getElementById("print-report").addEventListener("click",()=>window.print());
+document.getElementById("reset-check").addEventListener("click",()=>{checks.forEach(x=>x.value="unanswered");updateReport();});
+</script>
+</body></html>
