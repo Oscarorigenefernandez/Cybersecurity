@@ -336,3 +336,103 @@ body::before { display: none !important; }
 .feature-card-main, .contact-panel, .brief-note, .notice {
   background: #ffffff !important;
 }
+
+
+/* Charcoal + white monochrome theme */
+:root {
+  color-scheme: dark;
+  --bg: #242629;
+  --bg-soft: #2c2f33;
+  --panel: #ffffff;
+  --panel-raised: #f3f4f5;
+  --line: #45494f;
+  --line-bright: #777d85;
+  --green: #ffffff;
+  --green-soft: #e5e7eb;
+  --cyan: #d1d5db;
+  --text: #ffffff;
+  --muted: #c1c5ca;
+  --muted-strong: #e2e4e7;
+  --danger: #b4232f;
+  --shadow: 0 18px 48px rgba(0,0,0,.18);
+}
+html, body, main {
+  background: #242629 !important;
+  color: #fff !important;
+}
+body {
+  background-image: none !important;
+}
+body::before { display: none !important; }
+.site-header, header, .topbar, .oc-site-nav {
+  background: rgba(36,38,41,.96) !important;
+  border-bottom-color: #45494f !important;
+}
+.brand, .brand-name, h1, h2, h3 { color: #fff !important; }
+.brand-name span, .brand span:last-child, h1 span, h2 span,
+.eyebrow, .feature-arrow, .feature-link, .text-link, .footer-motto,
+.console-live, .console-foot, .principle-index, .value-card > span {
+  color: #fff !important;
+}
+.brand-mark { border-color: #fff !important; color: #fff !important; }
+.nav-links a, .links a, nav a { color: #d1d5db !important; }
+.nav-links a:hover, .links a:hover, nav a:hover { color: #fff !important; }
+.nav-links .nav-contact { background: #35383d !important; border-color: #777d85 !important; }
+.hero-console, .feature-card, .value-card, .about-card, .values-card,
+.card, .panel, .stat, .mission-card, .project-card, .brief-card {
+  background: #fff !important;
+  color: #242629 !important;
+  border-color: #e1e3e6 !important;
+  box-shadow: 0 18px 48px rgba(0,0,0,.16) !important;
+}
+.feature-card h3, .value-card h3, .card h1, .card h2, .card h3,
+.panel h1, .panel h2, .panel h3, .brief-card h1, .brief-card h2,
+.brief-card h3, .hero-console h1, .hero-console h2, .hero-console h3 {
+  color: #242629 !important;
+}
+.feature-card p, .value-card p, .console-row, .console-title,
+.console-head, .console-foot, .feature-top, .card p, .panel p,
+.brief-card p, .brief-card label { color: #555b63 !important; }
+.console-logo, .console-logo span:last-of-type { color: #242629 !important; }
+.console-logo b { color: #242629 !important; }
+.console-rule, .console-row { border-color: #e1e3e6 !important; }
+.principles-band, .section-muted {
+  background: #2c2f33 !important;
+  border-color: #45494f !important;
+}
+.contact-panel {
+  background: #fff !important;
+  border-color: #e1e3e6 !important;
+  color: #242629 !important;
+}
+.contact-panel h2, .contact-panel p { color: #242629 !important; }
+input, textarea, select,
+.brief-field input, .brief-field select, .brief-field textarea {
+  background: #fff !important;
+  color: #242629 !important;
+  border-color: #b9bec5 !important;
+}
+.brief-note, .notice {
+  background: #f3f4f5 !important;
+  color: #45494f !important;
+  border-left-color: #777d85 !important;
+}
+.brief-submit, .button-primary, .btn-primary,
+.button-primary, .btn.primary, .primary-btn, .btn:not(.alt) {
+  background: #242629 !important;
+  color: #fff !important;
+  border-color: #242629 !important;
+}
+.brief-submit:hover, .button-primary:hover, .btn-primary:hover {
+  background: #45494f !important;
+  border-color: #45494f !important;
+}
+.button, .btn, .primary-btn { color: #242629 !important; border-color: #777d85 !important; }
+.button-primary, .btn.primary, .primary-btn, .btn:not(.alt) { color: #fff !important; }
+.pill, .score, .live, .online, .mission-bottom span { color: #45494f !important; }
+.footer-motto { color: #d1d5db !important; }
+::selection { color: #242629; background: #fff; }
+@media (max-width:700px) {
+  .nav-links { background: #242629 !important; }
+  .nav-links a { color: #fff !important; }
+}
